@@ -2,7 +2,7 @@
 
 ## Overview
 
-Axiom Protocol has deployed 23+ verified smart contracts on Arbitrum One, with additional contracts planned for the Universe Blockchain (L3).
+Axiom Protocol has deployed 23 verified smart contracts on Arbitrum One, with additional contracts planned for the Universe Blockchain (L3).
 
 > **Patent Pending:** Smart contract designs are proprietary and protected.
 
@@ -10,82 +10,91 @@ Axiom Protocol has deployed 23+ verified smart contracts on Arbitrum One, with a
 
 ## Deployed Contracts (Arbitrum One)
 
-### Core Protocol
-- AxiomProtocolToken - ERC-20 governance token
-- AxiomGovernance - DAO governance
-- AxiomTreasury - Protocol treasury
-- AxiomStaking - Token staking
+For the complete list of all 23 contracts with addresses and verification status, see [docs/contract_registry.md](../docs/contract_registry.md).
 
-### Identity & Compliance
-- AxiomIdentityComplianceHub - KYC/AML verification hub
-- AxiomIdentityRegistry - User identity management
-- AxiomComplianceOracle - Regulatory compliance checks
+### Core Protocol (6 contracts)
 
-### DePIN Infrastructure
-- AxiomDePINRegistry - Node registration
-- AxiomDePINStaking - Node operator staking
-- AxiomDePINRewards - Reward distribution
-- AxiomIoTDataValidator - IoT data validation
+| Contract | Purpose |
+|----------|---------|
+| AxiomV2 (AXM Token) | ERC-20 governance token with fee routing |
+| AxiomIdentityComplianceHub | KYC/AML verification hub |
+| AxiomTreasuryAndRevenueHub | Protocol treasury and revenue distribution |
+| AxiomStakingAndEmissionsHub | Token staking and emissions |
+| CitizenCredentialRegistry | Citizen identity credentials |
+| AxiomLandAndAssetRegistry | Land parcels and property registration |
 
-### Real Estate (KeyGrow)
-- KeyGrowPropertyRegistry - Property tokenization (ERC-1155)
-- KeyGrowEnrollment - Tenant enrollment
-- KeyGrowStaking - Option consideration staking
-- KeyGrowEquityTracker - Equity accumulation
+### Real Estate / KeyGrow (3 contracts)
 
-### Banking & Finance
-- AxiomBankingCore - Core banking logic
-- AxiomLending - Loan origination
-- AxiomSavings - Savings accounts
-- AxiomPayments - Payment processing
+| Contract | Purpose |
+|----------|---------|
+| LeaseAndRentEngine | Lease management and equity conversion |
+| RealtorModule | Realtor registration and commissions |
+| CapitalPoolsAndFunds | Investment pools and option staking |
 
-### DEX & Trading
-- AxiomDEXRouter - Swap routing
-- AxiomLiquidityPool - AMM pools
-- AxiomOrderBook - Limit orders
-- MarketsAndListingsHub - Securities trading
+### DePIN Infrastructure (4 contracts)
 
-### Cross-Chain
-- AxiomBridge - Cross-chain transfers
-- AxiomRelayer - Message relaying
+| Contract | Purpose |
+|----------|---------|
+| DePINNodeSuite | Node staking and leasing |
+| DePINNodeSales | Node sales with ETH/AXM payments |
+| IoTOracleNetwork | IoT data validation |
+| UtilityAndMeteringHub | Smart city utility metering |
+
+### DEX & Trading (3 contracts)
+
+| Contract | Purpose |
+|----------|---------|
+| AxiomExchangeHub | Internal DEX for token swaps |
+| MarketsAndListingsHub | Tokenized securities trading |
+| OracleAndMetricsRelay | Price feeds and metrics |
+
+### Cross-Chain & Advanced (4 contracts)
+
+| Contract | Purpose |
+|----------|---------|
+| CrossChainAndLaunchModule | Cross-chain operations |
+| CitizenReputationOracle | Reputation scoring |
+| TransportAndLogisticsHub | Transport tracking |
+| SustainabilityHub | Carbon credits and sustainability |
+
+### Community & Engagement (3 contracts)
+
+| Contract | Purpose |
+|----------|---------|
+| CommunitySocialHub | Community features |
+| AxiomAcademyHub | Educational content |
+| GamificationHub | Rewards and achievements |
 
 ---
 
-## Contract Categories
+## Contract Summary
 
-### 1. DePIN Contracts (8)
-Node management, staking, rewards, data validation
-
-### 2. Governance Contracts (6)
-Token voting, proposals, council elections, treasury control
-
-### 3. Treasury Contracts (4)
-Fund management, buybacks, grants, revenue distribution
-
-### 4. Property/Real Estate (7)
-Property tokenization, ownership tracking, transfers
-
-### 5. Cross-Chain (4)
-Bridge contracts, message passing, state sync
-
-### 6. Smart City (12+)
-Energy, water, land, citizen ID, civic governance, licensing
+| Category | Count |
+|----------|-------|
+| Core Protocol | 6 |
+| Real Estate (KeyGrow) | 3 |
+| DePIN Infrastructure | 4 |
+| DEX & Trading | 3 |
+| Cross-Chain & Advanced | 4 |
+| Community & Engagement | 3 |
+| **Total Production Contracts** | **23** |
 
 ---
 
 ## Technical Standards
 
 ### Token Standards
-- ERC-20 - AXM governance token
-- ERC-1155 - Property shares (multi-token)
-- ERC-721 - Unique certificates (planned)
+- **ERC-20** - AXM governance token
+- **ERC-1155** - Property shares (multi-token)
+- **ERC-721** - Unique certificates (planned)
 
 ### Security Features
-- OpenZeppelin contracts base
-- Reentrancy guards
-- Access control (roles)
+- OpenZeppelin Contracts v5.x base
+- Solidity 0.8.20+ with overflow protection
+- ReentrancyGuard on state-changing functions
+- Role-based AccessControl
 - Pausable functionality
-- Upgradeable proxies
+- Immutable (non-upgradeable) contracts
 
 ### Compliance
 - ISO 20022 data formats
@@ -96,15 +105,3 @@ Energy, water, land, citizen ID, civic governance, licensing
 ---
 
 ## Development Stack
-
-- Solidity 0.8.20+
-- OpenZeppelin Contracts
-- Hardhat (development)
-- Ethers.js (interaction)
-- Arbitrum One (deployment)
-
----
-
-**Licensing Required:** licensing@axiomprotocol.io
-
-Copyright (c) 2024 Axiom Protocol. All Rights Reserved.
