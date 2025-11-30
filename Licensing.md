@@ -110,7 +110,7 @@ Temporary access for qualified investors.
 
 ## Restricted Uses
 
-The following are NOT permitted without explicit license:
+The following are **NOT** permitted without explicit license:
 
 - Commercial deployment
 - Revenue-generating applications
@@ -167,6 +167,31 @@ Execute licensing agreement.
 
 ### Step 6: Onboarding
 Technical onboarding and support.
+
+---
+
+## Support Included
+
+All licenses include:
+- Initial setup support
+- Technical documentation
+- Email support
+- Security updates
+
+Enterprise licenses add:
+- Dedicated account manager
+- Priority support (24/7)
+- Custom development
+- Training sessions
+
+---
+
+## Payment Terms
+
+- Annual licensing (most common)
+- Multi-year discounts available
+- Revenue share options
+- Milestone-based for large projects
 
 ---
 

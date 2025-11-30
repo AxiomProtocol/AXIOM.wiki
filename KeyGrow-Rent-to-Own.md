@@ -79,23 +79,48 @@ Each property displays:
 
 ## Smart Contract Architecture
 
+```
 KeyGrowPropertyRegistry.sol
-- Property tokenization (ERC-1155)
-- Share minting/transfers
-- Ownership tracking
-- Purchase execution
+├── Property tokenization (ERC-1155)
+├── Share minting/transfers
+├── Ownership tracking
+└── Purchase execution
 
 KeyGrowEnrollment.sol
-- Tenant applications
-- Option consideration handling
-- Lease management
-- Equity calculations
+├── Tenant applications
+├── Option consideration handling
+├── Lease management
+└── Equity calculations
 
 KeyGrowStaking.sol
-- Option fee staking
-- AXM rewards (8% APR)
-- Reward claiming
-- Purchase credit tracking
+├── Option fee staking
+├── AXM rewards (8% APR)
+├── Reward claiming
+└── Purchase credit tracking
+```
+
+---
+
+## User Journeys
+
+### For Tenants
+1. Connect wallet
+2. Browse properties
+3. View financial analysis
+4. Apply for enrollment
+5. Pay option consideration
+6. Sign lease
+7. Pay rent monthly
+8. Watch equity grow
+9. Purchase when ready
+
+### For Property Sellers
+1. List property
+2. Set terms
+3. Review applications
+4. Accept tenants
+5. Receive rent payments
+6. Transfer ownership at close
 
 ---
 
@@ -118,6 +143,22 @@ KeyGrowStaking.sol
 - Liquid property shares
 - Diversification
 - Passive income
+
+---
+
+## Technical Integration
+
+### Required APIs
+- ATTOM_API_KEY (property data)
+- RENTCAST_API_KEY (rental estimates)
+- WALKSCORE_API_KEY (location scores)
+
+### Database Tables
+- `keygrow_properties`
+- `keygrow_enrollments`
+- `keygrow_deposits`
+- `keygrow_equity_events`
+- `keygrow_payments`
 
 ---
 

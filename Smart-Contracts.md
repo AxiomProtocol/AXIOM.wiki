@@ -105,3 +105,39 @@ For the complete list of all 23 contracts with addresses and verification status
 ---
 
 ## Development Stack
+
+```
+Solidity 0.8.20+
+├── OpenZeppelin Contracts v5.x
+├── Hardhat (development)
+├── Ethers.js (interaction)
+└── Arbitrum One (deployment)
+```
+
+---
+
+## Security
+
+- Internal security review: Complete
+- External audit: Planned Q2 2026 (Post-TGE)
+- Bug bounty: Planned
+
+For complete security documentation including admin controls, audit roadmap, and responsible disclosure, see:
+- [[Security]] - Wiki security overview (investor/auditor friendly)
+- [docs/security.md](../docs/security.md) - Technical security documentation
+
+---
+
+## Future Contracts
+
+### Universe Blockchain (L3)
+- Native AXM as gas token
+- Optimized for smart city operations
+- Custom precompiles
+- Higher throughput
+
+---
+
+**Licensing Required:** licensing@axiomprotocol.io
+
+Copyright (c) 2024 Axiom Protocol. All Rights Reserved.
